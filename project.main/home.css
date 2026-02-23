@@ -9,7 +9,7 @@
 
 body {
   min-height: 100vh;
-  background-image: url("frontviewbg.png");
+  background-image: url("/PSGburgerWebProject/project.main/frontviewbg.png");
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
